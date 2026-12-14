@@ -1,17 +1,29 @@
-# ABC-Food-Delivery-Business-Analysis-Project
-A practical Business Analyst portfolio project demonstrating BRD, FRD, stakeholder analysis, user stories, process flows and test cases
+# ABC Restaurant – Food Delivery Application
 
-ABC FOOD DELIVERY – BUSINESS ANALYST PRACTICE PROJECT BY NIKHIL SINGH
-This folder contains seven templates:
-01_Project_Overview.docx
-02_Stakeholder_List.xlsx
-03_BRD.docx
-04_FRD.docx
-05_Process_Flow.drawio(html view)
-06_User_Stories.xlsx
-07_Test_Cases.xlsx
+## Project Overview
+This is a self-initiated Business Analysis practice project for a fictional restaurant planning to develop a food delivery application.
 
-HOW TO USE
-1. Open DOCX files in Microsoft Word or Google Docs.
-2. Open XLSX files in Microsoft Excel or Google Sheets.
-3. Open the DRAWIO file at html view.
+## Business Problem
+The restaurant currently manages customer orders manually, which can lead to order errors, delays, and difficulty tracking deliveries.
+
+## Project Objective
+To propose a digital food delivery solution that allows customers to browse menus, place orders, make payments, and track deliveries.
+
+## Business Analysis Deliverables
+1. Project Overview
+2. Stakeholder Analysis
+3. Business Requirements Document (BRD)
+4. Functional Requirements Document (FRD)
+5. Process Flow Diagram
+6. User Stories and Acceptance Criteria
+7. Test Scenarios and Test Cases
+
+## Tools Used
+- Microsoft Word
+- Microsoft Excel
+- Draw.io
+
+## Project Type
+Self-initiated learning and portfolio project.
+
+**Note:** ABC Restaurant is fictional.
